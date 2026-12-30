@@ -18,7 +18,7 @@ I build practical web applications, backend services, intelligent automations, a
 
 ## About Me
 
-I'm a software engineer focused on building end-to-end digital solutions — from responsive user interfaces and scalable backend APIs to database design, real-time systems, and cloud-ready deployments.
+I'm a software engineer focused on building end-to-end digital solutions from responsive user interfaces and scalable backend APIs to database design, real-time systems, and cloud-ready deployments.
 
 I work across the JavaScript/TypeScript and PHP ecosystems, developing applications with React, Next.js, Node.js, Express, and Laravel. I also explore AI engineering, LLM-powered applications, agentic AI systems, MCP servers, and workflow automation to create tools that can reason, interact with services, and streamline repetitive processes.
 
